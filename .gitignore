@@ -1,0 +1,28 @@
+# ===== Root ignores =====
+# Env & secrets
+.env
+*.env
+
+# Docker volumes / data
+db_data/
+n8n_data/
+dataTest/
+payslips/
+data/
+tmp/
+
+# Logs
+*.log
+*.out
+
+# OS/IDE junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python cache everywhere
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
